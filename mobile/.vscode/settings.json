@@ -1,0 +1,10 @@
+{
+  "gradle.enable": false,
+  "java.jdt.ls.enable": false,
+  "java.configuration.detectJdksAtStart": false,
+  "java.import.gradle.enabled": false,
+  "java.import.gradle.wrapper.enabled": false,
+  "java.import.gradle.java.home": "",
+  "java.compile.nullAnalysis.mode": "disabled",
+  "makefile.configureOnOpen": false
+}
